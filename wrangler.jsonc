@@ -1,0 +1,7 @@
+// Cloudflare Worker that just serves the static files in public/ (no backend).
+// Deploy: Cloudflare → Workers & Pages → Create → Import from GitHub (SPYA0/IT), deploy command `npx wrangler deploy`.
+{
+  "name": "it-shop",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./public" }
+}

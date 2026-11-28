@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اي تي للحاسبات والشبكات | IT — لابتوبات، شاشات MSI وأجهزة شبكات — الكرادة، بغداد</title>
+<meta name="description" content="اي تي للحاسبات والشبكات — بغداد، الكرادة، شارع الصناعة. لابتوبات Dell و HP مفحوصة بضمان، شاشات MSI، أجهزة فايبر Huawei، راوترات وسويچات TP-Link و Cisco. توصيل مجاني على اللابتوبات.">
+<meta name="theme-color" content="#101a3f">
+<link rel="icon" href="img/logo.png">
+<meta property="og:title" content="اي تي للحاسبات والشبكات | IT">
+<meta property="og:description" content="لابتوبات، شاشات MSI وأجهزة شبكات — الكرادة، شارع الصناعة">
+<meta property="og:image" content="img/ads/M1_0.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+/* ===== Theme: change these to re-colour the whole site.
+   IT / آي تي brand = deep navy of the fingerprint logo + electric blue/cyan of their posters. ===== */
+:root{
+  --navy:#101a3f; --navy-2:#0a112b; --ink-logo:#16224f; --blue:#1f5eff; --blue-2:#3b82f6; --cyan:#22d3ee;
+  --bg:#f2f5fb; --card:#fff; --line:#e2e8f3; --ink:#0f1b36; --muted:#5b6885; --tile:#eef3fc; --wa:#25d366; --hot:#ef4444;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Cairo,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font-family:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1200px;margin:auto;padding:0 16px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+[hidden]{display:none!important}
+
+/* top bar + header */
+.topbar{background:var(--navy-2);color:#b9c5e6;font-size:13px}
+.topbar .wrap{display:flex;gap:18px;justify-content:space-between;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.topbar b{color:#fff}
+header{position:sticky;top:0;z-index:20;background:#ffffffeb;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;height:70px}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
+.logo img{height:46px;width:46px}
+.logo b{display:block;font-size:17px;line-height:1.15;font-weight:900;color:var(--ink-logo)}
+.logo small{display:block;font-size:10.5px;letter-spacing:1.5px;color:var(--blue);font-weight:800}
+.search{flex:1;display:flex;max-width:520px;margin-inline-start:auto;background:var(--bg);border:1.5px solid var(--line);border-radius:14px;overflow:hidden}
+.search input{flex:1;border:0;background:transparent;padding:10px 14px;font-size:15px;outline:0;min-width:0}
+.search:focus-within{border-color:var(--blue)}
+.cart-btn{position:relative;background:var(--navy);color:#fff;border:0;border-radius:14px;padding:10px 16px;font-weight:700;font-size:15px;cursor:pointer;white-space:nowrap;flex:none}
+.cart-btn b{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:var(--blue);color:#fff;font-size:13px;margin-inline-start:6px;padding:0 5px}
+.cart-btn.bump{animation:bump .4s}
+@keyframes bump{50%{transform:scale(1.12)}}
+@media(max-width:720px){header .wrap{flex-wrap:wrap;height:auto;padding-top:8px;padding-bottom:8px}.search{order:3;max-width:none;flex-basis:100%}.logo b{font-size:15px}.topbar .hide-m{display:none}}
+
+/* hero */
+.hero{background:radial-gradient(800px 420px at 85% 20%,#1f5eff55,transparent 70%),radial-gradient(600px 400px at 10% 90%,#22d3ee22,transparent 70%),linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;position:relative;overflow:hidden}
+#net{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:24px;align-items:center;padding-top:48px;padding-bottom:58px}
+.pill{display:inline-flex;gap:8px;align-items:center;background:#ffffff12;border:1px solid #ffffff26;border-radius:30px;padding:4px 14px;font-size:13px;font-weight:700}
+.pill i{width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 10px #4ade80}
+.hero h1{font-size:clamp(30px,5vw,52px);font-weight:900;line-height:1.25;margin:14px 0 10px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--cyan),#7aa2ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#c3cdea;font-size:17px;max-width:540px;margin-bottom:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:14px;font-weight:700;border:0;cursor:pointer;font-size:16px;margin:0 0 10px 8px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-b{background:var(--blue);color:#fff;box-shadow:0 10px 26px #1f5eff55}
+.btn-wa{background:var(--wa);color:#fff}
+.btn-o{background:#ffffff14;color:#fff;border:1px solid #ffffff33}
+.stats{display:flex;gap:26px;margin-top:18px;flex-wrap:wrap}
+.stats b{display:block;font-size:24px;font-weight:900}
+.stats span{font-size:13px;color:#9fb0db}
+.stage{position:relative;height:400px}
+.stage .ring{position:absolute;inset:6% 8%;border-radius:50%;border:1px dashed #7aa2ff55;animation:spin 40s linear infinite}
+.stage .ring.r2{inset:18% 20%;border-color:#22d3ee44;animation-duration:28s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stage .glow{position:absolute;inset:22%;border-radius:50%;background:radial-gradient(circle,#1f5eff66,transparent 70%);filter:blur(10px)}
+.float{position:absolute;filter:drop-shadow(0 24px 30px #0008);animation:fl 6s ease-in-out infinite}
+.float.f1{width:62%;top:2%;left:19%}
+.float.f2{width:46%;bottom:2%;left:0;animation-delay:-2s}
+.float.f3{width:30%;bottom:6%;right:2%;animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(-12px)}}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{height:300px;order:-1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* features */
+.feats{margin-top:-28px;position:relative;z-index:2}
+.feats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:flex;gap:12px;align-items:center;box-shadow:0 10px 30px #0f1b3612}
+.feat i{font-style:normal;font-size:24px;width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--tile);flex:none}
+.feat b{display:block;font-size:15px}
+.feat span{font-size:13px;color:var(--muted)}
+@media(max-width:860px){.feats .wrap{grid-template-columns:1fr 1fr}.feat{padding:12px}.feat i{width:40px;height:40px;font-size:20px}}
+
+/* sections */
+section{padding:54px 0}
+.sec-h{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(24px,3.4vw,32px);font-weight:900;line-height:1.3}
+.sec-h h2 small{display:block;font-size:13px;color:var(--blue);letter-spacing:1px;font-weight:800}
+.sec-h p{color:var(--muted)}
+
+/* category tiles */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cat{position:relative;overflow:hidden;border-radius:20px;padding:18px;min-height:170px;color:#fff;cursor:pointer;border:0;text-align:right;background:linear-gradient(150deg,#1b2a63,var(--navy-2));transition:transform .2s,box-shadow .2s}
+.cat:hover{transform:translateY(-4px);box-shadow:0 16px 34px #101a3f40}
+.cat b{font-size:20px;font-weight:900;display:block;position:relative;z-index:1}
+.cat span{font-size:13px;color:#b9c5e6;position:relative;z-index:1}
+.cat img{position:absolute;width:62%;bottom:-6%;left:-4%;filter:drop-shadow(0 10px 16px #0007);transition:transform .3s}
+.cat:hover img{transform:scale(1.06) rotate(-2deg)}
+@media(max-width:860px){.cats{grid-template-columns:1fr 1fr}.cat{min-height:140px}}
+
+/* products */
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;flex:1}
+.tab{border:1.5px solid var(--line);background:var(--card);border-radius:30px;padding:7px 16px;font-weight:700;font-size:14px;cursor:pointer;color:var(--ink)}
+.tab small{color:var(--muted);font-weight:600;margin-inline-start:4px}
+.tab.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tab.on small{color:#b9c5e6}
+.toolbar select{border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:8px 12px;font-size:14px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:1020px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:720px){.grid{grid-template-columns:1fr 1fr;gap:10px}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;animation:pop .4s both}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px #0f1b3618}
+@keyframes pop{from{opacity:0;transform:translateY(12px)}}
+.ph{position:relative;aspect-ratio:1;background:radial-gradient(circle at 50% 60%,#ffffff,var(--tile) 75%);cursor:pointer;display:grid;place-items:center;padding:12px}
+.ph img{width:100%;height:100%;object-fit:contain;transition:transform .3s}
+.card:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;top:10px;right:10px;background:var(--blue);color:#fff;font-size:12px;font-weight:800;border-radius:20px;padding:2px 10px}
+.brand{position:absolute;top:10px;left:10px;font-size:11px;font-weight:900;letter-spacing:1px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:8px;padding:1px 7px}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.body h3{font-size:16px;line-height:1.35;font-weight:800;cursor:pointer}
+.body .ar{font-size:13px;color:var(--muted);line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chips span{font-size:11.5px;background:var(--tile);border-radius:8px;padding:1px 7px;color:#2b3a5e;font-weight:600}
+.opts{display:flex;flex-wrap:wrap;gap:6px}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:10px;padding:3px 9px;font-size:12.5px;font-weight:700;cursor:pointer;color:var(--ink)}
+.opt.on{border-color:var(--blue);background:#1f5eff12;color:var(--blue)}
+.foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.price{font-weight:900;font-size:18px;color:var(--navy)}
+.price small{font-size:12px;color:var(--muted);font-weight:700}
+.price.ask{font-size:14px;color:var(--blue)}
+.add{border:0;background:var(--blue);color:#fff;border-radius:12px;padding:8px 12px;font-weight:800;cursor:pointer;font-size:14px;white-space:nowrap}
+.add:hover{background:#1748c9}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px}
+@media(max-width:720px){.body{padding:10px}.body h3{font-size:14px}.chips{display:none}.price{font-size:15px}.add{padding:7px 10px;font-size:13px}.foot{flex-wrap:wrap}.add{flex:1}}
+
+/* business band */
+.biz{background:linear-gradient(150deg,var(--navy),var(--navy-2));color:#fff;border-radius:28px;padding:34px;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;position:relative;overflow:hidden}
+.biz::after{content:"";position:absolute;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,#1f5eff55,transparent 70%);top:-120px;left:-80px}
+.biz h2{font-size:clamp(22px,3vw,30px);font-weight:900;margin-bottom:8px}
+.biz p{color:#c3cdea}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.svc div{background:#ffffff10;border:1px solid #ffffff1f;border-radius:14px;padding:10px 12px;font-size:14px}
+.svc b{display:block;font-size:15px}
+.svc span{color:#9fb0db;font-size:12.5px}
+.form{background:#fff;color:var(--ink);border-radius:20px;padding:20px;position:relative;z-index:1;display:flex;flex-direction:column;gap:10px}
+.form h3{font-size:18px;font-weight:900}
+.form label{font-size:13px;font-weight:700;color:var(--muted)}
+.form input,.form select,.form textarea{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;font-size:15px;background:var(--bg);outline:0}
+.form input:focus,.form select:focus,.form textarea:focus{border-color:var(--blue)}
+.form .btn{margin:4px 0 0;justify-content:center}
+@media(max-width:860px){.biz{grid-template-columns:1fr;padding:22px}.svc{grid-template-columns:1fr 1fr}}
+
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px}
+.box h3{font-size:20px;font-weight:900;margin-bottom:12px}
+.row{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-bottom:1px dashed var(--line)}
+.row:last-child{border:0}
+.row i{font-style:normal;width:38px;height:38px;border-radius:12px;background:var(--tile);display:grid;place-items:center;flex:none}
+.row b{display:block}
+.row span{color:var(--muted);font-size:14px}
+.cover{border-radius:22px;overflow:hidden;position:relative;min-height:300px;background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;padding:26px;display:flex;flex-direction:column;justify-content:flex-end}
+.cover img{position:absolute;width:44%;top:10%;left:6%;opacity:.95;filter:drop-shadow(0 20px 30px #0009)}
+.cover h3{font-size:26px;font-weight:900;position:relative}
+.cover p{color:#c3cdea;position:relative}
+.cover .btn{position:relative;align-self:flex-start;margin:12px 0 0}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+footer{background:var(--navy-2);color:#9fb0db;padding:26px 0;font-size:14px;margin-top:20px}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{color:#fff}
+
+/* modal + drawer */
+.shade{position:fixed;inset:0;background:#0a112bb3;backdrop-filter:blur(3px);z-index:40;opacity:0;pointer-events:none;transition:opacity .25s}
+.shade.on{opacity:1;pointer-events:auto}
+.modal{position:fixed;z-index:41;inset:0;display:grid;place-items:center;padding:16px;pointer-events:none}
+.mbox{background:#fff;border-radius:24px;max-width:900px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;pointer-events:auto;transform:translateY(20px) scale(.97);opacity:0;transition:.25s}
+.modal.on .mbox{transform:none;opacity:1}
+.mimg{background:radial-gradient(circle at 50% 55%,#fff,var(--tile) 75%);padding:18px;position:relative;display:flex;flex-direction:column;gap:10px}
+.mimg .big{aspect-ratio:1;display:grid;place-items:center}
+.mimg .big img{max-height:100%;object-fit:contain;border-radius:12px}
+.seg{display:flex;background:#fff;border:1px solid var(--line);border-radius:12px;padding:3px;align-self:center}
+.seg button{border:0;background:transparent;border-radius:9px;padding:5px 12px;font-weight:700;font-size:13px;cursor:pointer;color:var(--muted)}
+.seg button.on{background:var(--navy);color:#fff}
+.minfo{padding:22px;display:flex;flex-direction:column;gap:12px}
+.minfo h3{font-size:22px;font-weight:900;line-height:1.3}
+.minfo ul{list-style:none;display:flex;flex-direction:column;gap:6px;font-size:14px}
+.minfo li{padding-inline-start:18px;position:relative}
+.minfo li::before{content:"";position:absolute;right:0;top:9px;width:7px;height:7px;border-radius:2px;background:var(--blue)}
+.x{position:absolute;top:12px;left:12px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;box-shadow:0 4px 12px #0002;font-size:20px;cursor:pointer;z-index:2}
+.mfoot{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:auto}
+.mfoot .btn{margin:0}
+@media(max-width:720px){.mbox{grid-template-columns:1fr;border-radius:20px}.minfo{padding:16px}}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(420px,100%);background:#fff;z-index:42;transform:translateX(-105%);transition:transform .3s;display:flex;flex-direction:column}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line)}
+.dh h3{font-size:20px;font-weight:900}
+.dh .x{position:static;box-shadow:none;background:var(--bg)}
+.items{flex:1;overflow:auto;padding:10px 18px}
+.it{display:grid;grid-template-columns:64px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.it img{width:64px;height:64px;object-fit:contain;background:var(--tile);border-radius:12px}
+.it b{font-size:14px;display:block;line-height:1.3}
+.it small{color:var(--muted);font-size:12px}
+.qty{display:flex;align-items:center;gap:4px}
+.qty button{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;font-weight:800}
+.df{padding:16px 18px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.sum{display:flex;justify-content:space-between;font-weight:900;font-size:18px}
+.note{font-size:12.5px;color:var(--muted)}
+.df .btn{margin:0;justify-content:center}
+.df .form{padding:0;gap:8px}
+.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,120px);background:var(--navy);color:#fff;padding:10px 18px;border-radius:14px;font-weight:700;z-index:60;transition:transform .3s;box-shadow:0 10px 30px #0005}
+.toast.on{transform:translate(-50%,0)}
+.wa-fab{position:fixed;bottom:18px;right:18px;width:56px;height:56px;border-radius:50%;background:var(--wa);display:grid;place-items:center;z-index:30;box-shadow:0 10px 24px #25d36666}
+.wa-fab svg{width:30px;height:30px;fill:#fff}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>📍 <b id="tAddr"></b></span>
+  <span class="hide-m">🚚 <b>توصيل مجاني على اللابتوبات</b> · فحص وتجهيز قبل التسليم</span>
+  <span>📞 <b class="ltr" id="tPhone"></b></span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#top"><img src="img/logo.webp" alt="IT آي تي"><span><b>اي تي للحاسبات والشبكات</b><small>COMPUTER &amp; NETWORK</small></span></a>
+  <label class="search"><input id="q" type="search" placeholder="ابحث: Dell 7410، شاشة 4K، راوتر فايبر…" autocomplete="off"></label>
+  <button class="cart-btn" id="cartBtn" aria-label="السلة">🛒 السلة<b id="cartN">0</b></button>
+</div></header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <span class="pill"><i></i> متواجدين بالكرادة — شارع الصناعة</span>
+      <h1>لابتوبات، شاشات <em>MSI</em><br>وكل ما تحتاجه شبكتك</h1>
+      <p>لابتوبات Dell و HP نظيفة ومفحوصة بضمان، شاشات MSI للكيمنك والتصميم، وأجهزة فايبر وراوترات وسويچات للبيت والشركات — بأسعار واضحة والطلب مباشرة على الواتساب.</p>
+      <a class="btn btn-b" href="#products">تصفّح المنتجات ←</a>
+      <a class="btn btn-wa" id="heroWa" target="_blank" rel="noopener">واتساب</a>
+      <div class="stats">
+        <div><b id="stCount">20</b><span>منتج بالموقع</span></div>
+        <div><b>MSI</b><span>شاشات أصلية</span></div>
+        <div><b class="ltr">19K+</b><span>متابع على فيسبوك</span></div>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="ring"></div><div class="ring r2"></div><div class="glow"></div>
+      <img class="float f1" src="img/p/msi-274qpf-x32.webp" alt="">
+      <img class="float f2" src="img/p/hp-840-g8.webp" alt="">
+      <img class="float f3" src="img/p/huawei-k662d.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<div class="feats"><div class="wrap">
+  <div class="feat"><i>🛡️</i><div><b>لابتوبات بضمان</b><span>نظيفة ومفحوصة قبل التسليم</span></div></div>
+  <div class="feat"><i>🚚</i><div><b>توصيل مجاني</b><span>على كل اللابتوبات</span></div></div>
+  <div class="feat"><i>🖥️</i><div><b>شاشات MSI</b><span>من 25 لغاية 34 إنش</span></div></div>
+  <div class="feat"><i>🌐</i><div><b>حلول شبكات</b><span>فايبر، راوترات، سويچات</span></div></div>
+</div></div>
+
+<section>
+  <div class="wrap">
+    <div class="sec-h reveal"><h2><small>الأقسام</small>شنو تدوّر؟</h2><p>اختار القسم وشوف كل الموديلات والأسعار</p></div>
+    <div class="cats" id="cats"></div>
+  </div>
+</section>
+
+<section id="products" style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-h reveal"><h2><small>المنتجات</small>الموديلات المتوفرة</h2><p>الأسعار بالدينار العراقي ومأخوذة من آخر منشورات الصفحة</p></div>
+    <div class="toolbar">
+      <div class="tabs" id="tabs"></div>
+      <select id="sort" aria-label="ترتيب">
+        <option value="">الترتيب: المقترح</option>
+        <option value="asc">السعر: من الأقل</option>
+        <option value="desc">السعر: من الأعلى</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="business">
+  <div class="wrap">
+    <div class="biz reveal">
+      <div style="position:relative;z-index:1">
+        <h2>عندك شركة أو مكتب؟ نجهّز شبكتك كاملة</h2>
+        <p>غير المنتجات اللي بالموقع، نوفّر معدات الشبكات والمراقبة والسيرفرات للشركات والمحلات. كلّنا شنو تحتاج ونرجعلك بعرض سعر على الواتساب.</p>
+        <div class="svc">
+          <div><b>📹 كاميرات مراقبة</b><span>Hikvision و TP-Link VIGI مع أجهزة التسجيل NVR/DVR</span></div>
+          <div><b>🗄️ سيرفرات</b><span>HP ProLiant DL380 Gen9 لقواعد البيانات والـ Virtualization</span></div>
+          <div><b>🔀 سويچات إدارية</b><span>Cisco Catalyst و Nexus، وسويچات TP-Link</span></div>
+          <div><b>🧵 كابلات ومستلزمات</b><span>كيبل CAT6A بكرة 305م، رؤوس RJ45، باور سبلاي، هواتف IP</span></div>
+        </div>
+      </div>
+      <form class="form" id="bizForm">
+        <h3>اطلب عرض سعر</h3>
+        <div><label for="bName">الاسم / اسم الشركة</label><input id="bName" required></div>
+        <div><label for="bNeed">شنو تحتاج؟</label>
+          <select id="bNeed"><option>كاميرات مراقبة</option><option>سويچات وشبكة مكتب</option><option>سيرفر</option><option>كابلات وتمديدات</option><option>لابتوبات بالجملة</option><option>غير ذلك</option></select></div>
+        <div><label for="bNote">التفاصيل (العدد، المكان، الميزانية…)</label><textarea id="bNote" rows="3"></textarea></div>
+        <button class="btn btn-wa" type="submit">إرسال على الواتساب</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:10px">
+  <div class="wrap">
+    <div class="sec-h reveal"><h2><small>زورونا</small>محلنا بشارع الصناعة</h2></div>
+    <div class="visit">
+      <div class="box reveal">
+        <h3>معلومات التواصل</h3>
+        <div class="row"><i>📍</i><div><b>العنوان</b><span id="vAddr"></span></div></div>
+        <div class="row"><i>💬</i><div><b>واتساب واتصال</b><span class="ltr" id="vPhone"></span></div></div>
+        <div class="row"><i>📞</i><div><b>رقم ثاني</b><span class="ltr" id="vPhone2"></span></div></div>
+        <div class="row"><i>✉️</i><div><b>البريد</b><span class="ltr" id="vMail"></span></div></div>
+        <div class="row"><i>🌐</i><div><b>تابعونا</b><span><a id="vFb" target="_blank" rel="noopener">فيسبوك</a> · <a id="vIg" target="_blank" rel="noopener">إنستغرام it.iraq.2020</a></span></div></div>
+      </div>
+      <div class="cover reveal">
+        <img src="img/logo.webp" alt="">
+        <h3>آي تي — IT</h3>
+        <p>Computer and Network Technologies — لابتوبات، شاشات وشبكات.</p>
+        <a class="btn btn-b" id="vMap" target="_blank" rel="noopener">افتح الموقع على الخريطة</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>© <span id="yr"></span> اي تي للحاسبات والشبكات — بغداد، الكرادة</span>
+  <span><a id="fFb" target="_blank" rel="noopener">فيسبوك</a> · <a id="fIg" target="_blank" rel="noopener">إنستغرام</a></span>
+</div></footer>
+
+<a class="wa-fab" id="waFab" target="_blank" rel="noopener" aria-label="واتساب"><svg viewBox="0 0 32 32"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.9-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.8 9.9 5 16 5s11 4.8 11 10.7-4.9 10.6-11 10.6zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2l-1 1.3c-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.6-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.5 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.6 5.8 5 2.9 1.1 3.4.9 4.1.8.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.7-.5z"/></svg></a>
+
+<div class="shade" id="shade"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mName"><div class="mbox" style="position:relative">
+  <button class="x" id="mClose" aria-label="إغلاق">×</button>
+  <div class="mimg">
+    <div class="big"><img id="mImg" alt=""></div>
+    <div class="seg"><button class="on" data-v="img">صورة المنتج</button><button data-v="ad">الإعلان الأصلي</button></div>
+  </div>
+  <div class="minfo">
+    <span class="brand" id="mBrand" style="position:static;align-self:flex-start"></span>
+    <h3><bdi id="mName"></bdi></h3>
+    <p id="mAr" style="color:var(--muted)"></p>
+    <div class="opts" id="mOpts"></div>
+    <ul id="mDet"></ul>
+    <div class="mfoot">
+      <span class="price" id="mPrice"></span>
+      <button class="btn btn-b" id="mAdd">أضف للسلة</button>
+      <a class="btn btn-wa" id="mAsk" target="_blank" rel="noopener">استفسار</a>
+    </div>
+  </div>
+</div></div>
+
+<aside class="drawer" id="drawer" aria-label="السلة">
+  <div class="dh"><h3>🛒 السلة</h3><button class="x" id="dClose" aria-label="إغلاق">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="df" id="dFoot">
+    <div class="sum"><span>المجموع</span><span id="sum"></span></div>
+    <p class="note" id="sumNote"></p>
+    <div id="step1"><button class="btn btn-b" id="toCheckout" style="width:100%">إكمال الطلب</button></div>
+    <form class="form" id="checkout" hidden>
+      <input id="cName" placeholder="الاسم الكامل" required>
+      <input id="cPhone" placeholder="رقم الهاتف" inputmode="tel" required>
+      <select id="cGov" required></select>
+      <input id="cAddr" placeholder="العنوان (المنطقة، أقرب نقطة دالة)" required>
+      <textarea id="cNote" rows="2" placeholder="ملاحظات (اختياري)"></textarea>
+      <button class="btn btn-wa" type="submit">إرسال الطلب على الواتساب</button>
+    </form>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script src="products.js"></script>
+<script>
+/* ===== IT shop page logic. Data lives in products.js (SHOP, CATEGORIES, PRODUCTS). ===== */
+const $ = s => document.querySelector(s);
+const fmt = n => n.toLocaleString('en-US');
+const waLink = t => 'https://wa.me/' + SHOP.wa + '?text=' + encodeURIComponent(t);
+const GOVS = ['بغداد','البصرة','نينوى','أربيل','النجف','كربلاء','بابل','ذي قار','الأنبار','ديالى','كركوك','صلاح الدين','واسط','ميسان','الديوانية','المثنى','دهوك','السليمانية','حلبجة'];
+
+// ---- shop info into the page
+$('#tAddr').textContent = SHOP.address; $('#vAddr').textContent = SHOP.address;
+$('#tPhone').textContent = SHOP.phone; $('#vPhone').textContent = SHOP.phone; $('#vPhone2').textContent = SHOP.phone2;
+$('#vMail').textContent = SHOP.email; $('#yr').textContent = new Date().getFullYear();
+['#vFb','#fFb'].forEach(s => $(s).href = SHOP.facebook); ['#vIg','#fIg'].forEach(s => $(s).href = SHOP.instagram);
+$('#vMap').href = SHOP.maps;
+$('#heroWa').href = $('#waFab').href = waLink('هلا، عندي استفسار عن منتجاتكم');
+$('#stCount').textContent = PRODUCTS.length;
+$('#cGov').innerHTML = '<option value="">المحافظة</option>' + GOVS.map(g => `<option>${g}</option>`).join('');
+
+// ---- categories + tabs
+const catName = id => (CATEGORIES.find(c => c.id === id) || {}).name || '';
+const catHero = { laptops: 'img/p/dell-7430.webp', monitors: 'img/p/msi-275upd-e14.webp', fiber: 'img/p/huawei-k662d.webp', network: 'img/p/tplink-archer-ax10.webp' };
+$('#cats').innerHTML = CATEGORIES.filter(c => c.id !== 'all').map(c => {
+  const n = PRODUCTS.filter(p => p.cat === c.id).length;
+  return `<button class="cat reveal" data-cat="${c.id}"><b>${c.icon} ${c.name}</b><span>${n} موديل</span><img src="${catHero[c.id] || ''}" alt="" loading="lazy"></button>`;
+}).join('');
+let state = { cat: 'all', q: '', sort: '' };
+function renderTabs() {
+  $('#tabs').innerHTML = CATEGORIES.map(c => {
+    const n = c.id === 'all' ? PRODUCTS.length : PRODUCTS.filter(p => p.cat === c.id).length;
+    return `<button class="tab ${state.cat === c.id ? 'on' : ''}" data-cat="${c.id}">${c.name}<small>${n}</small></button>`;
+  }).join('');
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-cat]'); if (!t) return;
+  state.cat = t.dataset.cat; renderTabs(); renderGrid();
+  if (t.classList.contains('cat')) $('#products').scrollIntoView({ behavior: 'smooth' });
+});
+
+// ---- product grid
+const sel = {}; // chosen option index per product id
+const optOf = p => p.options[sel[p.id] || 0];
+const priceHtml = o => o.price == null ? '<span class="price ask">السعر بالخاص</span>' : `<span class="price">${fmt(o.price)} <small>د.ع</small></span>`;
+function renderGrid() {
+  const q = state.q.trim().toLowerCase();
+  let list = PRODUCTS.filter(p => (state.cat === 'all' || p.cat === state.cat) &&
+    (!q || [p.name, p.brand, p.ar, catName(p.cat), ...p.specs, ...p.details].join(' ').toLowerCase().includes(q)));
+  if (state.sort) list = [...list].sort((a, b) => {
+    const pa = optOf(a).price, pb = optOf(b).price;
+    if (pa == null) return 1; if (pb == null) return -1;
+    return state.sort === 'asc' ? pa - pb : pb - pa;
+  });
+  $('#grid').innerHTML = list.length ? list.map((p, i) => {
+    const o = optOf(p);
+    return `<article class="card" style="animation-delay:${Math.min(i, 12) * 35}ms" data-id="${p.id}">
+      <div class="ph" data-open="${p.id}">${p.tag ? `<span class="tag">${p.tag}</span>` : ''}<span class="brand">${p.brand}</span>
+        <img src="${o.image}" alt="${p.name}" loading="lazy" width="560" height="560"></div>
+      <div class="body">
+        <h3 data-open="${p.id}"><bdi>${p.name}</bdi></h3>
+        <p class="ar">${p.ar}</p>
+        <div class="chips">${p.specs.map(s => `<span>${s}</span>`).join('')}</div>
+        ${p.options.length > 1 ? `<div class="opts">${p.options.map((x, k) => `<button class="opt ${k === (sel[p.id] || 0) ? 'on' : ''}" data-pick="${p.id}" data-k="${k}">${x.label}</button>`).join('')}</div>` : ''}
+        <div class="foot">${priceHtml(o)}<button class="add" data-add="${p.id}">${o.price == null ? 'اطلب' : 'أضف'} +</button></div>
+      </div></article>`;
+  }).join('') : '<p class="empty">ما لكينا منتج بهذا الاسم — جرّب كلمة ثانية أو راسلنا على الواتساب 👋</p>';
+}
+$('#q').addEventListener('input', e => { state.q = e.target.value; if (state.q && state.cat !== 'all') { state.cat = 'all'; renderTabs(); } renderGrid(); });
+$('#q').addEventListener('keydown', e => { if (e.key === 'Enter') $('#products').scrollIntoView({ behavior: 'smooth' }); });
+$('#sort').addEventListener('change', e => { state.sort = e.target.value; renderGrid(); });
+$('#grid').addEventListener('click', e => {
+  const pick = e.target.closest('[data-pick]');
+  if (pick) { sel[pick.dataset.pick] = +pick.dataset.k; renderGrid(); return; }
+  const add = e.target.closest('[data-add]');
+  if (add) { const p = PRODUCTS.find(x => x.id === add.dataset.add); addToCart(p.id, sel[p.id] || 0); return; }
+  const open = e.target.closest('[data-open]');
+  if (open) openModal(open.dataset.open);
+});
+
+// ---- details modal
+let cur = null, view = 'img';
+function openModal(id) {
+  cur = PRODUCTS.find(p => p.id === id); view = 'img';
+  $('#mBrand').textContent = cur.brand; $('#mName').textContent = cur.name; $('#mAr').textContent = cur.ar;
+  $('#mDet').innerHTML = cur.details.map(d => `<li>${d}</li>`).join('');
+  fillModal(); show('#modal');
+}
+function fillModal() {
+  const k = sel[cur.id] || 0, o = cur.options[k];
+  $('#mImg').src = view === 'ad' ? o.ad : o.image; $('#mImg').alt = cur.name;
+  document.querySelectorAll('.seg button').forEach(b => b.classList.toggle('on', b.dataset.v === view));
+  $('#mOpts').innerHTML = cur.options.length > 1 ? cur.options.map((x, i) => `<button class="opt ${i === k ? 'on' : ''}" data-mk="${i}">${x.label}${x.price ? ' — ' + fmt(x.price) : ''}</button>`).join('') : '';
+  $('#mPrice').outerHTML = priceHtml(o).replace('class="price', 'id="mPrice" class="price');
+  $('#mAdd').textContent = o.price == null ? 'أضف للطلب' : 'أضف للسلة';
+  $('#mAsk').href = waLink(`هلا، أريد أستفسر عن ${cur.name} (${o.label})`);
+}
+$('#mOpts').addEventListener('click', e => { const b = e.target.closest('[data-mk]'); if (b) { sel[cur.id] = +b.dataset.mk; fillModal(); renderGrid(); } });
+document.querySelector('.seg').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { view = b.dataset.v; fillModal(); } });
+$('#mAdd').addEventListener('click', () => { addToCart(cur.id, sel[cur.id] || 0); hideAll(); });
+$('#mClose').addEventListener('click', hideAll);
+
+// ---- cart (localStorage key it-cart, items "productId|optionIndex": qty)
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem('it-cart')) || {}; } catch (e) { cart = {}; }
+const save = () => { try { localStorage.setItem('it-cart', JSON.stringify(cart)); } catch (e) {} };
+const lines = () => Object.entries(cart).map(([key, qty]) => {
+  const [id, k] = key.split('|'); const p = PRODUCTS.find(x => x.id === id); if (!p) return null;
+  const o = p.options[+k] || p.options[0]; return { key, p, o, qty };
+}).filter(Boolean);
+function addToCart(id, k) {
+  const key = id + '|' + k; cart[key] = (cart[key] || 0) + 1; save(); renderCart();
+  const b = $('#cartBtn'); b.classList.remove('bump'); void b.offsetWidth; b.classList.add('bump');
+  toast('تمت الإضافة للسلة ✓');
+}
+function renderCart() {
+  const L = lines();
+  $('#cartN').textContent = L.reduce((s, l) => s + l.qty, 0);
+  $('#items').innerHTML = L.length ? L.map(l => `<div class="it"><img src="${l.o.image}" alt="">
+    <div><b><bdi>${l.p.name}</bdi></b><small>${l.p.options.length > 1 ? l.o.label + ' · ' : ''}${l.o.price == null ? 'السعر بالخاص' : fmt(l.o.price) + ' د.ع'}</small></div>
+    <div class="qty"><button data-q="${l.key}" data-d="1">+</button><b>${l.qty}</b><button data-q="${l.key}" data-d="-1">−</button></div></div>`).join('')
+    : '<p class="empty">السلة فارغة — اختار منتج وضيفه 🛒</p>';
+  const total = L.reduce((s, l) => s + (l.o.price || 0) * l.qty, 0);
+  const ask = L.some(l => l.o.price == null), lap = L.some(l => l.p.cat === 'laptops'), other = L.some(l => l.p.cat !== 'laptops');
+  $('#sum').textContent = fmt(total) + ' د.ع' + (ask ? ' +' : '');
+  $('#sumNote').textContent = [ask ? 'بعض المنتجات سعرها بالخاص ويتأكد بالواتساب.' : '', lap ? 'التوصيل مجاني على اللابتوبات.' : '', other ? 'أجور توصيل باقي المنتجات تتأكد ويانا بالواتساب.' : ''].filter(Boolean).join(' ');
+  $('#dFoot').hidden = !L.length;
+}
+$('#items').addEventListener('click', e => {
+  const b = e.target.closest('[data-q]'); if (!b) return;
+  const k = b.dataset.q; cart[k] = (cart[k] || 0) + (+b.dataset.d); if (cart[k] <= 0) delete cart[k]; save(); renderCart();
+});
+$('#cartBtn').addEventListener('click', () => { $('#checkout').hidden = true; $('#step1').hidden = false; show('#drawer'); });
+$('#dClose').addEventListener('click', hideAll);
+$('#toCheckout').addEventListener('click', () => { $('#step1').hidden = true; $('#checkout').hidden = false; $('#cName').focus(); });
+$('#checkout').addEventListener('submit', e => {
+  e.preventDefault();
+  const L = lines(); if (!L.length) return;
+  const total = L.reduce((s, l) => s + (l.o.price || 0) * l.qty, 0);
+  const msg = ['🛒 طلب جديد من الموقع', '',
+    ...L.map((l, i) => `${i + 1}) ${l.p.name}${l.p.options.length > 1 ? ' — ' + l.o.label : ''} × ${l.qty} = ${l.o.price == null ? 'السعر بالخاص' : fmt(l.o.price * l.qty) + ' د.ع'}`),
+    '', `المجموع: ${fmt(total)} د.ع${L.some(l => l.o.price == null) ? ' + منتجات سعرها بالخاص' : ''}`,
+    '', `الاسم: ${$('#cName').value}`, `الهاتف: ${$('#cPhone').value}`, `المحافظة: ${$('#cGov').value}`, `العنوان: ${$('#cAddr').value}`,
+    $('#cNote').value ? `ملاحظات: ${$('#cNote').value}` : ''].filter(x => x !== null).join('\n');
+  window.open(waLink(msg), '_blank');
+  cart = {}; save(); renderCart(); hideAll(); toast('تم تجهيز الطلب — أرسله من الواتساب ✓');
+});
+$('#bizForm').addEventListener('submit', e => {
+  e.preventDefault();
+  window.open(waLink(`🏢 طلب عرض سعر\nالاسم: ${$('#bName').value}\nالمطلوب: ${$('#bNeed').value}\nالتفاصيل: ${$('#bNote').value || '-'}`), '_blank');
+});
+
+// ---- overlays
+function show(s) { $('#shade').classList.add('on'); $(s).classList.add('on'); document.body.style.overflow = 'hidden'; }
+function hideAll() { ['#shade', '#modal', '#drawer'].forEach(s => $(s).classList.remove('on')); document.body.style.overflow = ''; }
+$('#shade').addEventListener('click', hideAll);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') hideAll(); });
+let tt; function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(tt); tt = setTimeout(() => el.classList.remove('on'), 1800); }
+
+// ---- reveal on scroll
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), { threshold: .12 });
+const watch = () => document.querySelectorAll('.reveal:not(.in)').forEach(el => io.observe(el));
+
+// ---- hero background: a slowly moving network of nodes (paused when the hero is off-screen)
+(function () {
+  const cv = $('#net'), cx = cv.getContext('2d'); let W, H, pts = [], run = true, raf;
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function size() { const r = cv.getBoundingClientRect(), d = Math.min(devicePixelRatio || 1, 2); W = r.width; H = r.height; cv.width = W * d; cv.height = H * d; cx.setTransform(d, 0, 0, d, 0, 0);
+    const n = Math.round(Math.min(70, W * H / 16000)); pts = Array.from({ length: n }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35 })); }
+  function frame() {
+    cx.clearRect(0, 0, W, H);
+    for (const p of pts) { p.x += p.vx; p.y += p.vy; if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1; }
+    cx.lineWidth = 1;
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+      const a = pts[i], b = pts[j], d = Math.hypot(a.x - b.x, a.y - b.y);
+      if (d < 130) { cx.strokeStyle = `rgba(122,162,255,${(1 - d / 130) * .5})`; cx.beginPath(); cx.moveTo(a.x, a.y); cx.lineTo(b.x, b.y); cx.stroke(); }
+    }
+    cx.fillStyle = '#7dd3fc'; for (const p of pts) { cx.beginPath(); cx.arc(p.x, p.y, 1.8, 0, 6.3); cx.fill(); }
+    if (run && !reduce) raf = requestAnimationFrame(frame);
+  }
+  size(); frame(); addEventListener('resize', () => { size(); if (reduce) frame(); });
+  new IntersectionObserver(([e]) => { const was = run; run = e.isIntersecting; if (run && !was) frame(); else if (!run) cancelAnimationFrame(raf); }).observe(cv);
+})();
+
+renderTabs(); renderGrid(); renderCart(); watch();
+</script>
+</body>
+</html>
